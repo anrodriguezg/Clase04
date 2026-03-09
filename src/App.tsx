@@ -15,8 +15,6 @@ const App = () => {
             <View>
               <Text style={styles.text}> Hello Word </Text>
             </View>
-          /*aqui importar el homescreen*/
-          /*aqui importar el loginscreen*/
         </ScrollView>
       </SafeAreaView>
     </SafeAreaProvider>

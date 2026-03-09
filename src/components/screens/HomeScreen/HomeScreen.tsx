@@ -2,12 +2,10 @@ import React from "react";
 import { View, Text } from "react-native";
 import { styles } from "./HomeScreen.style";
 
-const HomeScreen = () => {
+export const HomeScreen = () => {
   return (
     <View style={styles.container}>
       <Text style={styles.text}>Hello World</Text>
     </View>
   );
 };
-
-export default HomeScreen;
